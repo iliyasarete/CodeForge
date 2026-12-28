@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodeForge — Live HTML/CSS/JS Playground</title><meta name="description" content="Write HTML, CSS and JavaScript and see it run instantly — with a live console, templates, snippet saving and one-click export.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"></head>
+<body>
+<header>
+<div class="logo">⚡ Code<span>Forge</span></div>
+<div class="toolbar">
+<select id="templateSel"><option value="">📚 Templates…</option><option value="landing">🚀 Landing page</option><option value="counter">🔢 Counter app</option><option value="todo">✅ To-do app</option><option value="game">🐍 Mini canvas game</option><option value="gradient">🎨 Gradient studio</option></select>
+<label class="chk"><input type="checkbox" id="autoRun" checked> Auto-run</label>
+<button id="runBtn" class="primary">▶ Run</button>
+<button id="openBtn" class="ghost">↗ Open result</button>
+<button id="dlBtn" class="ghost">⬇️ Export .html</button>
+</div></header>
+
+<main>
+<section class="editors">
+<div class="ed-card"><div class="ed-head"><span>🟧 HTML</span><button data-copy="html" class="mini">Copy</button></div><textarea id="htmlIn"></textarea></div>
+<div class="ed-card"><div class="ed-head"><span>🟦 CSS</span><button data-copy="css" class="mini">Copy</button></div><textarea id="cssIn"></textarea></div>
+<div class="ed-card"><div class="ed-head"><span>🟨 JavaScript</span><button data-copy="js" class="mini">Copy</button></div><textarea id="jsIn"></textarea></div>
+</section>
+
+<section class="right">
+<div class="preview-card"><div class="ed-head"><span>👀 Live preview</span><span class="muted" id="statusTxt">ready</span></div>
+<iframe id="preview" sandbox="allow-scripts allow-modals" title="preview"></iframe></div>
+<div class="console-card"><div class="ed-head"><span>🖥️ Console</span><button id="clearConsole" class="mini">Clear</button></div>
+<div id="consoleOut"><div class="log dim">// console.log output from your JavaScript appears here</div></div></div>
+</section>
+</main>
+
+<section class="snippets">
+<h3>💾 Saved snippets</h3><p class="muted">Save the current HTML/CSS/JS under a name — stored in your browser.</p>
+<form id="saveForm"><input id="snippetName" placeholder="Snippet name — e.g. my-button-animation" maxlength="40"><button class="primary">Save snippet</button></form>
+<div id="snippetList"></div>
+</section>
+
+<footer>Made with ❤️ by <a href="https://github.com/iliyasarete" target="_blank">@iliyasarete</a> · CodeForge · MIT · Your code runs only in your browser.</footer>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/codemirror.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/xml/xml.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/javascript/javascript.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/css/css.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.16/mode/htmlmixed/htmlmixed.min.js"></script>
+<script src="script.js"></script></body></html>
