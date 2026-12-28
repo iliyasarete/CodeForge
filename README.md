@@ -1,5 +1,10 @@
 # ⚡ CodeForge — Live Code Playground
 
+<div align="center">
+<img src="assets/demo.svg" alt="CodeForge — animated demo" width="100%"/>
+</div>
+
+
 > Write HTML, CSS & JavaScript on the left. Watch it run on the right. Instantly.
 
 **▶ Live demo:** https://iliyasarete.github.io/CodeForge/
